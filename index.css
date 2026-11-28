@@ -1,5 +1,3 @@
-
-/* EZZ STEEL — unified visual system */
 :root {
     --navy: #071d38;
     --navy-2: #0d2d52;
@@ -37,8 +35,6 @@ body {
     background-size: cover;
     background-attachment: fixed;
 }
-
-/* Menu button */
 #menu {
     position: absolute;
     width: 1px;
@@ -165,7 +161,6 @@ body {
     }
 }
 
-/* Home — match center */
 .main-content {
     width: min(100%, 900px);
     margin: 22px auto 0;
@@ -340,8 +335,6 @@ body {
     .vs { font-size: 13px; }
 }
 
-
-/* ===== Mobile viewport/background fix ===== */
 @media (max-width: 768px) {
     html {
         width: 100%;
@@ -359,8 +352,6 @@ body {
         background: var(--navy) !important;
     }
 
-    /* Keep the mobile wallpaper tied to the phone screen,
-       not stretched to the full height of the page content. */
     body::before {
         content: "";
         position: fixed;
@@ -382,7 +373,6 @@ body {
     }
 }
 
-/* Tables stay readable on narrow phones and scroll inside their panel. */
 @media (max-width: 768px) {
     .league-table {
         overflow-x: auto;
